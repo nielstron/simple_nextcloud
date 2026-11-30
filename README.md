@@ -7,7 +7,7 @@
 
 -----
 
-A deliberately small Android Nextcloud client for minimal usability:
+A deliberately small Android Nextcloud client focused on file browsing, sharing, and uploading/downloading.
 
 - Navigate the Nextcloud file system.
 - Simple image viewer to quickly swipe through galleries.
